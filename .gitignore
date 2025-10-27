@@ -182,3 +182,11 @@ log/
 *.ckpt
 scripts/*.txt
 log/
+
+# large artifacts
+log/
+*.pth
+*.pt
+*.ckpt
+scripts/debug_log.txt
+
