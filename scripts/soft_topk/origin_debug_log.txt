@@ -1,0 +1,1344 @@
+/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[2025-09-29 05:28:56,837 tvr 123 INFO]: local_rank: 0 world_size: 1
+[2025-09-29 05:28:56,837 tvr 130 INFO]: Effective parameters:
+[2025-09-29 05:28:56,837 tvr 132 INFO]:   <<< anno_path: /home/wlgh8749/msrvtt_data/
+[2025-09-29 05:28:56,837 tvr 132 INFO]:   <<< base_encoder: ViT-B/32
+[2025-09-29 05:28:56,837 tvr 132 INFO]:   <<< batch_size: 256
+[2025-09-29 05:28:56,837 tvr 132 INFO]:   <<< batch_size_val: 256
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< clip_lr: 0.0006
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< datatype: msrvtt
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< debug_limit: 0
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< device: cuda:0
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< distributed: 0
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< do_eval: 0
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< do_train: 1
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< epochs: 1
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< frame_pos: 1
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< init_model: None
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< kf_json_test: /home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_test.json
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< kf_json_train: /home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_train.json
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< kf_json_train_test: /home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_train.json
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< kf_json_val: /home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_test.json
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< local_rank: 0
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< lora_dim: 8
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< max_frames: 12
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< max_words: 32
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< merge_frame_num: 2-2-3
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< merge_layer: 8-9-10
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< merge_mode: wavg
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< merge_tau: 0.07
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< merge_token_proportion: 30-10
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< n_display: 50
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< output_dir: /home/wlgh8749/TempMe_mine/log/MSRVTT
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< pretrained_path: /home/wlgh8749/modules/
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< seed: 42
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< tome_propattn: True
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< tome_r: 2
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< tome_tracesource: False
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< trail_mode: overlay
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< video_framerate: 1
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< video_path: /home/wlgh8749/MSRVTT/videos/all
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< warmup_proportion: 0.1
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< weight_decay: 0.2
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< workers: 8
+[2025-09-29 05:28:56,838 tvr 132 INFO]:   <<< world_size: 1
+[2025-09-29 05:28:56,838 tvr.models.modeling 45 INFO]: v_LoRA: 8 dim
+[2025-09-29 05:28:57,147 tvr.models.modeling 79 INFO]: Position_embedding: [12, 6, 3]
+[2025-09-29 05:28:57,625 tvr.models.modeling 92 INFO]: tome: 2 r | False tracesource | True propattn
+[2025-09-29 05:28:57,625 tvr.models.modeling 94 INFO]: merge_layer: 8-9-10
+[2025-09-29 05:28:57,625 tvr.models.modeling 95 INFO]: merge_frame_num: 2-2-3
+[2025-09-29 05:28:57,625 tvr.models.modeling 96 INFO]: merge_token_proportion: 30-10
+[2025-09-29 05:28:57,625 tvr.models.modeling 97 INFO]: frame_pos: 1
+[val] Unique sentence is 995 , all num is 1000
+Video number: 1000
+Total Pairs: 1000
+[INFO] Loaded keyframe cache: /home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_test.json (items=1000)
+[2025-09-29 05:28:58,011 tvr 172 INFO]: ***** Running test *****
+[2025-09-29 05:28:58,011 tvr 173 INFO]:   Num examples = 1000
+[2025-09-29 05:28:58,011 tvr 174 INFO]:   Batch size = 256
+[2025-09-29 05:28:58,011 tvr 175 INFO]:   Num steps = 4
+[2025-09-29 05:28:58,011 tvr 176 INFO]: ***** Running val *****
+[2025-09-29 05:28:58,011 tvr 177 INFO]:   Num examples = 1000
+[train] Unique sentence is 150648 , all num is 180000
+Video number: 9000
+Total Pairs: 180000
+[INFO] Loaded keyframe cache: /home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_train.json (items=9000)
+[2025-09-29 05:29:04,123 tvr 188 INFO]: ***** Running training *****
+[2025-09-29 05:29:04,123 tvr 189 INFO]:   Num examples = 180000
+[2025-09-29 05:29:04,123 tvr 190 INFO]:   Batch size = 256
+[2025-09-29 05:29:04,123 tvr 191 INFO]:   Num steps = 703
+[2025-09-29 05:29:04,124 tvr 218 INFO]: Tuned Parameters: ['clip.transformer.resblocks.0.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.0.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.1.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.1.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.10.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.10.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.11.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.11.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.2.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.2.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.3.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.3.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.4.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.4.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.5.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.5.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.6.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.6.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.7.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.7.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.8.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.8.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.9.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.9.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.0.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.0.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.1.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.1.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.10.TVPt_Video_Positional_embedding', 'clip.visual.transformer.resblocks.10.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.10.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.11.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.11.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.2.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.2.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.3.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.3.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.4.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.4.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.5.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.5.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.6.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.6.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.7.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.7.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.8.TVPt_Video_Positional_embedding', 'clip.visual.transformer.resblocks.8.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.8.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.9.TVPt_Video_Positional_embedding', 'clip.visual.transformer.resblocks.9.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.9.attn.TVPt_LoRA_b']
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.435044e+06  sum_after=1.435044e+06  diff=0.000000e+00  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.941708e+06  sum_after=1.941708e+06  diff=1.250000e-01  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=2.344044e+06  sum_after=2.344044e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.493210e+06  sum_after=2.493210e+06  diff=0.000000e+00  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.616237e+06  sum_after=2.616237e+06  diff=0.000000e+00  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.641350e+06  sum_after=2.641349e+06  diff=2.500000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.543548e+06  sum_after=2.543548e+06  diff=0.000000e+00  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=2.519110e+06  sum_after=2.519110e+06  diff=2.500000e-01  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.574635e+06  sum_after=2.574635e+06  diff=2.500000e-01  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.577577e+06  sum_after=2.577577e+06  diff=2.500000e-01  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.522772e+06  sum_after=2.522772e+06  diff=2.500000e-01  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=2.453322e+06  sum_after=2.453322e+06  diff=0.000000e+00  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.342074e+06  sum_after=2.342074e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=2.200550e+06  sum_after=2.200550e+06  diff=0.000000e+00  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.835406e+06  sum_after=1.835406e+06  diff=1.250000e-01  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/wlgh8749/TempMe_mine/main.py:299: UserWarning: Anomaly Detection has been enabled. This mode will increase the runtime and should only be enabled for debugging.
+  with torch.autograd.detect_anomaly():
+/home/wlgh8749/TempMe_mine/main.py:320: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  meters.update(time=batch_time, data=data_time, loss=float(reduced_l))
+[2025-09-29 05:29:37,440 tvr 326 INFO]: eta: 6:29:03  epoch: 0/1  iteration: 1/703  time: 33.2530 (33.2530)  data: 30.3576 (30.3576)  loss: 3.1463 (3.1463)  lr: 0.000008571  logit_scale: 100.00max mem: 64112
+[2025-09-29 05:29:37,444 tvr 388 INFO]: [start] extract
+  0%|          | 0/4 [00:00<?, ?it/s][modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.049920e+06  sum_after=1.049920e+06  diff=0.000000e+00  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.459128e+06  sum_after=1.459128e+06  diff=0.000000e+00  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=1.834092e+06  sum_after=1.834092e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.000323e+06  sum_after=2.000323e+06  diff=0.000000e+00  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.117128e+06  sum_after=2.117127e+06  diff=2.500000e-01  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.161257e+06  sum_after=2.161256e+06  diff=2.500000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.054257e+06  sum_after=2.054257e+06  diff=0.000000e+00  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=2.017516e+06  sum_after=2.017516e+06  diff=0.000000e+00  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.070963e+06  sum_after=2.070963e+06  diff=1.250000e-01  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.074634e+06  sum_after=2.074634e+06  diff=0.000000e+00  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.033766e+06  sum_after=2.033766e+06  diff=0.000000e+00  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=1.975786e+06  sum_after=1.975786e+06  diff=0.000000e+00  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.942972e+06  sum_after=1.942972e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=1.810788e+06  sum_after=1.810788e+06  diff=1.250000e-01  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.407942e+06  sum_after=1.407942e+06  diff=0.000000e+00  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+ 25%|██▌       | 1/4 [00:20<01:02, 20.80s/it][modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.031573e+06  sum_after=1.031573e+06  diff=0.000000e+00  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.417903e+06  sum_after=1.417903e+06  diff=0.000000e+00  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=1.803837e+06  sum_after=1.803837e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=1.967356e+06  sum_after=1.967356e+06  diff=1.250000e-01  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.086357e+06  sum_after=2.086357e+06  diff=0.000000e+00  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.132242e+06  sum_after=2.132242e+06  diff=2.500000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.027538e+06  sum_after=2.027538e+06  diff=1.250000e-01  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=1.995939e+06  sum_after=1.995939e+06  diff=0.000000e+00  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.050202e+06  sum_after=2.050202e+06  diff=0.000000e+00  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.056417e+06  sum_after=2.056417e+06  diff=1.250000e-01  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.019861e+06  sum_after=2.019861e+06  diff=0.000000e+00  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=1.957663e+06  sum_after=1.957663e+06  diff=0.000000e+00  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.925488e+06  sum_after=1.925488e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=1.789799e+06  sum_after=1.789799e+06  diff=0.000000e+00  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.377582e+06  sum_after=1.377582e+06  diff=0.000000e+00  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+ 50%|█████     | 2/4 [00:22<00:18,  9.28s/it][modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=9.762454e+05  sum_after=9.762453e+05  diff=6.250000e-02  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.355548e+06  sum_after=1.355548e+06  diff=0.000000e+00  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=1.742964e+06  sum_after=1.742964e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=1.908103e+06  sum_after=1.908102e+06  diff=1.250000e-01  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.025493e+06  sum_after=2.025493e+06  diff=0.000000e+00  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.071787e+06  sum_after=2.071787e+06  diff=1.250000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=1.966393e+06  sum_after=1.966393e+06  diff=0.000000e+00  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=1.932681e+06  sum_after=1.932681e+06  diff=1.250000e-01  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.986651e+06  sum_after=1.986651e+06  diff=0.000000e+00  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=1.990976e+06  sum_after=1.990976e+06  diff=1.250000e-01  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.953562e+06  sum_after=1.953562e+06  diff=0.000000e+00  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=1.893256e+06  sum_after=1.893256e+06  diff=0.000000e+00  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.862278e+06  sum_after=1.862278e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=1.728444e+06  sum_after=1.728444e+06  diff=0.000000e+00  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.337470e+06  sum_after=1.337470e+06  diff=1.250000e-01  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+ 75%|███████▌  | 3/4 [00:23<00:05,  5.54s/it][modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([2784, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([2784, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([2784, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=8.928269e+05  sum_after=8.928269e+05  diff=0.000000e+00  | x_in=(2784, 50, 768) -> x_sum=(2784, 48, 768) -> size_new=(2784, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([2784, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([2784, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.216587e+06  sum_after=1.216587e+06  diff=0.000000e+00  | x_in=(2784, 48, 768) -> x_sum=(2784, 46, 768) -> size_new=(2784, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([2784, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([2784, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=1.563412e+06  sum_after=1.563412e+06  diff=0.000000e+00  | x_in=(2784, 46, 768) -> x_sum=(2784, 44, 768) -> size_new=(2784, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([2784, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([2784, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=1.711988e+06  sum_after=1.711988e+06  diff=1.250000e-01  | x_in=(2784, 44, 768) -> x_sum=(2784, 42, 768) -> size_new=(2784, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([2784, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([2784, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=1.816223e+06  sum_after=1.816223e+06  diff=0.000000e+00  | x_in=(2784, 42, 768) -> x_sum=(2784, 40, 768) -> size_new=(2784, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([2784, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([2784, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=1.858623e+06  sum_after=1.858623e+06  diff=1.250000e-01  | x_in=(2784, 40, 768) -> x_sum=(2784, 38, 768) -> size_new=(2784, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([2784, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([2784, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=1.762256e+06  sum_after=1.762256e+06  diff=0.000000e+00  | x_in=(2784, 38, 768) -> x_sum=(2784, 36, 768) -> size_new=(2784, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([2784, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([2784, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=1.729678e+06  sum_after=1.729678e+06  diff=1.250000e-01  | x_in=(2784, 36, 768) -> x_sum=(2784, 34, 768) -> size_new=(2784, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([2784, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([2784, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.777332e+06  sum_after=1.777332e+06  diff=0.000000e+00  | x_in=(1392, 68, 768) -> x_sum=(1392, 48, 768) -> size_new=(1392, 48, 1)
+[CONS][] sum_before=1.782975e+06  sum_after=1.782975e+06  diff=0.000000e+00  | x_in=(1392, 48, 768) -> x_sum=(1392, 44, 768) -> size_new=(1392, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1392, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1392, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.751316e+06  sum_after=1.751316e+06  diff=1.250000e-01  | x_in=(696, 88, 768) -> x_sum=(696, 62, 768) -> size_new=(696, 62, 1)
+[CONS][] sum_before=1.697322e+06  sum_after=1.697322e+06  diff=0.000000e+00  | x_in=(696, 62, 768) -> x_sum=(696, 56, 768) -> size_new=(696, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([696, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([696, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=1.672148e+06  sum_after=1.672148e+06  diff=0.000000e+00  | x_in=(232, 168, 768) -> x_sum=(232, 118, 768) -> size_new=(232, 118, 1)
+[CONS][] sum_before=1.549397e+06  sum_after=1.549397e+06  diff=0.000000e+00  | x_in=(232, 118, 768) -> x_sum=(232, 107, 768) -> size_new=(232, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([232, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([232, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.182468e+06  sum_after=1.182468e+06  diff=0.000000e+00  | x_in=(232, 107, 768) -> x_sum=(232, 97, 768) -> size_new=(232, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([232, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([232, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([232, 12, 512])  | mask: torch.Size([232, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([232, 512])
+100%|██████████| 4/4 [00:24<00:00,  3.76s/it]100%|██████████| 4/4 [00:24<00:00,  6.07s/it]
+[2025-09-29 05:30:01,891 tvr 417 INFO]: [finish] extract
+[2025-09-29 05:30:01,891 tvr 419 INFO]: [start] calculate the similarity
+0it [00:00, ?it/s]4it [00:00, 863.56it/s]
+[2025-09-29 05:30:01,898 tvr 438 INFO]: [finish] calculate the similarity
+[2025-09-29 05:30:01,898 tvr 441 INFO]: [start] compute_metrics
+[2025-09-29 05:30:01,898 tvr 442 INFO]: sim matrix size: 1000, 1000
+[2025-09-29 05:30:01,918 tvr 449 INFO]: Eval base ...
+[2025-09-29 05:30:01,918 tvr 450 INFO]: Text-to-Video: R@1: 32.1 - R@5: 54.2 - R@10: 65.0 - R@50: 83.2 - Median R: 4.0 - Mean R: 38.5
+[2025-09-29 05:30:01,918 tvr 452 INFO]: Video-to-Text: R@1: 28.8 - R@5: 53.2 - R@10: 62.7 - R@50: 84.8 - Median R: 5.0 - Mean R: 39.4
+[2025-09-29 05:30:01,919 tvr 356 INFO]: The R1 is: 32.1000	| 32.1000	in base
+[2025-09-29 05:30:02,915 tvr 242 INFO]: Model saved to /home/wlgh8749/TempMe_mine/log/MSRVTT/best.pth
+[2025-09-29 05:30:02,916 tvr 361 INFO]: The best R1 is: 32.1000 at all
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.463660e+06  sum_after=1.463660e+06  diff=0.000000e+00  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.972531e+06  sum_after=1.972531e+06  diff=0.000000e+00  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=2.383822e+06  sum_after=2.383822e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.533396e+06  sum_after=2.533396e+06  diff=0.000000e+00  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.653214e+06  sum_after=2.653214e+06  diff=0.000000e+00  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.678946e+06  sum_after=2.678946e+06  diff=2.500000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.582590e+06  sum_after=2.582590e+06  diff=0.000000e+00  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=2.562946e+06  sum_after=2.562946e+06  diff=2.500000e-01  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.618584e+06  sum_after=2.618584e+06  diff=0.000000e+00  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.620528e+06  sum_after=2.620528e+06  diff=0.000000e+00  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.562071e+06  sum_after=2.562071e+06  diff=0.000000e+00  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=2.494194e+06  sum_after=2.494194e+06  diff=0.000000e+00  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.383121e+06  sum_after=2.383121e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=2.239027e+06  sum_after=2.239027e+06  diff=0.000000e+00  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.878427e+06  sum_after=1.878427e+06  diff=0.000000e+00  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.404464e+06  sum_after=1.404464e+06  diff=2.500000e-01  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.911070e+06  sum_after=1.911070e+06  diff=2.500000e-01  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=2.341668e+06  sum_after=2.341668e+06  diff=2.500000e-01  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.487173e+06  sum_after=2.487173e+06  diff=0.000000e+00  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.610185e+06  sum_after=2.610185e+06  diff=2.500000e-01  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.635361e+06  sum_after=2.635361e+06  diff=0.000000e+00  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.541882e+06  sum_after=2.541882e+06  diff=2.500000e-01  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=2.518167e+06  sum_after=2.518167e+06  diff=0.000000e+00  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.572927e+06  sum_after=2.572927e+06  diff=0.000000e+00  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.575320e+06  sum_after=2.575320e+06  diff=0.000000e+00  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.519421e+06  sum_after=2.519421e+06  diff=0.000000e+00  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=2.451693e+06  sum_after=2.451694e+06  diff=2.500000e-01  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.359209e+06  sum_after=2.359209e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=2.216999e+06  sum_after=2.216999e+06  diff=0.000000e+00  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.848226e+06  sum_after=1.848226e+06  diff=0.000000e+00  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.499624e+06  sum_after=1.499624e+06  diff=0.000000e+00  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=2.030907e+06  sum_after=2.030907e+06  diff=0.000000e+00  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=2.439279e+06  sum_after=2.439279e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.586569e+06  sum_after=2.586569e+06  diff=2.500000e-01  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.710410e+06  sum_after=2.710410e+06  diff=0.000000e+00  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.738464e+06  sum_after=2.738464e+06  diff=0.000000e+00  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.643353e+06  sum_after=2.643353e+06  diff=0.000000e+00  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=2.618702e+06  sum_after=2.618702e+06  diff=2.500000e-01  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.673068e+06  sum_after=2.673068e+06  diff=0.000000e+00  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.674593e+06  sum_after=2.674593e+06  diff=0.000000e+00  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.620986e+06  sum_after=2.620986e+06  diff=2.500000e-01  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=2.550929e+06  sum_after=2.550929e+06  diff=2.500000e-01  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.446808e+06  sum_after=2.446808e+06  diff=0.000000e+00  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=2.305892e+06  sum_after=2.305892e+06  diff=2.500000e-01  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.937798e+06  sum_after=1.937798e+06  diff=1.250000e-01  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.461955e+06  sum_after=1.461955e+06  diff=1.250000e-01  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.970852e+06  sum_after=1.970851e+06  diff=1.250000e-01  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=2.389342e+06  sum_after=2.389342e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.534952e+06  sum_after=2.534952e+06  diff=0.000000e+00  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.657095e+06  sum_after=2.657095e+06  diff=2.500000e-01  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.685230e+06  sum_after=2.685229e+06  diff=2.500000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[CONS][] sum_before=2.588827e+06  sum_after=2.588827e+06  diff=2.500000e-01  | x_in=(3072, 38, 768) -> x_sum=(3072, 36, 768) -> size_new=(3072, 36, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 38→36  (expected drop ≈ 2)
+[L6] AFTER  block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L7] BEFORE block  x: torch.Size([3072, 36, 768])  | frames: 12  tokens: 36  cls: 1
+[CONS][] sum_before=2.563621e+06  sum_after=2.563621e+06  diff=2.500000e-01  | x_in=(3072, 36, 768) -> x_sum=(3072, 34, 768) -> size_new=(3072, 34, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 36→34  (expected drop ≈ 2)
+[L7] AFTER  block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L8] BEFORE block  x: torch.Size([3072, 34, 768])  | frames: 12  tokens: 34  cls: 1
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.619556e+06  sum_after=2.619556e+06  diff=0.000000e+00  | x_in=(1536, 68, 768) -> x_sum=(1536, 48, 768) -> size_new=(1536, 48, 1)
+[CONS][] sum_before=2.622150e+06  sum_after=2.622150e+06  diff=0.000000e+00  | x_in=(1536, 48, 768) -> x_sum=(1536, 44, 768) -> size_new=(1536, 44, 1)
+[ToMeBlock] CHECK  frames: 12→6 | cls: 1→2 | T: 34→44  (expected drop ≈ 24)
+[L8] AFTER  block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L9] BEFORE block  x: torch.Size([1536, 44, 768])  | frames: 6  tokens: 44  cls: 2
+frame merge 시작
+M_frame_num: 2, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.566228e+06  sum_after=2.566228e+06  diff=0.000000e+00  | x_in=(768, 88, 768) -> x_sum=(768, 62, 768) -> size_new=(768, 62, 1)
+[CONS][] sum_before=2.496700e+06  sum_after=2.496700e+06  diff=0.000000e+00  | x_in=(768, 62, 768) -> x_sum=(768, 56, 768) -> size_new=(768, 56, 1)
+[ToMeBlock] CHECK  frames: 6→3 | cls: 2→4 | T: 44→56  (expected drop ≈ 32)
+[L9] AFTER  block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L10] BEFORE block  x: torch.Size([768, 56, 768])  | frames: 3  tokens: 56  cls: 4
+frame merge 시작
+M_frame_num: 3, self.merge_token_proportion[0]: 0.3, self.merge_token_proportion[1]: 0.1
+merge_wavg()
+
+[CONS][] sum_before=2.392376e+06  sum_after=2.392377e+06  diff=2.500000e-01  | x_in=(256, 168, 768) -> x_sum=(256, 118, 768) -> size_new=(256, 118, 1)
+[CONS][] sum_before=2.250305e+06  sum_after=2.250305e+06  diff=0.000000e+00  | x_in=(256, 118, 768) -> x_sum=(256, 107, 768) -> size_new=(256, 107, 1)
+[ToMeBlock] CHECK  frames: 3→1 | cls: 4→12 | T: 56→107  (expected drop ≈ 61)
+[L10] AFTER  block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L11] BEFORE block  x: torch.Size([256, 107, 768])  | frames: 1  tokens: 107  cls: 12
+[CONS][] sum_before=1.887252e+06  sum_after=1.887252e+06  diff=1.250000e-01  | x_in=(256, 107, 768) -> x_sum=(256, 97, 768) -> size_new=(256, 97, 1)
+[ToMeBlock] CHECK  frames: 1→1 | cls: 12→12 | T: 107→97  (expected drop ≈ 10)
+[L11] AFTER  block  x: torch.Size([256, 97, 768])  | frames: 1  tokens: 97  cls: 12
+Layer for Token Merge end
+ **************************************************
+VIDEO end-of-transformer  (B*Nf', T', D): torch.Size([256, 97, 768])  | frames: 1  tokens: 97  T_actual: 97  cls: 12
+VIDEO before avg-pool  (B, Nf_org, D): torch.Size([256, 12, 512])  | mask: torch.Size([256, 12])
+VIDEO feat after avg-pool (B, D): torch.Size([256, 512])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO after conv1 (B*Nf, D, gh, gw): torch.Size([3072, 768, 7, 7])
+[modeling.py]의 VTRModel.get_video_feat -> VIDEO patch+cls (B*Nf, 1+T, D): torch.Size([3072, 50, 768])
+
+Layer for Token Merge start
+ **************************************************
+[L0] BEFORE block  x: torch.Size([3072, 50, 768])  | frames: 12  tokens: 50  cls: 1
+[CONS][] sum_before=1.432550e+06  sum_after=1.432550e+06  diff=0.000000e+00  | x_in=(3072, 50, 768) -> x_sum=(3072, 48, 768) -> size_new=(3072, 48, 1)Exception ignored in: <function VideoReader.__del__ at 0x7ff45d60e200>
+Traceback (most recent call last):
+  File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/decord/video_reader.py", line 67, in __del__
+    _CAPI_VideoReaderFree(self._handle)
+  File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/decord/_ffi/_ctypes/function.py", line 173, in __call__
+    check_call(_LIB.DECORDFuncCall(
+KeyboardInterrupt: 
+
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 50→48  (expected drop ≈ 2)
+[L0] AFTER  block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L1] BEFORE block  x: torch.Size([3072, 48, 768])  | frames: 12  tokens: 48  cls: 1
+[CONS][] sum_before=1.930579e+06  sum_after=1.930579e+06  diff=1.250000e-01  | x_in=(3072, 48, 768) -> x_sum=(3072, 46, 768) -> size_new=(3072, 46, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 48→46  (expected drop ≈ 2)
+[L1] AFTER  block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L2] BEFORE block  x: torch.Size([3072, 46, 768])  | frames: 12  tokens: 46  cls: 1
+[CONS][] sum_before=2.337721e+06  sum_after=2.337721e+06  diff=0.000000e+00  | x_in=(3072, 46, 768) -> x_sum=(3072, 44, 768) -> size_new=(3072, 44, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 46→44  (expected drop ≈ 2)
+[L2] AFTER  block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L3] BEFORE block  x: torch.Size([3072, 44, 768])  | frames: 12  tokens: 44  cls: 1
+[CONS][] sum_before=2.489982e+06  sum_after=2.489982e+06  diff=0.000000e+00  | x_in=(3072, 44, 768) -> x_sum=(3072, 42, 768) -> size_new=(3072, 42, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 44→42  (expected drop ≈ 2)
+[L3] AFTER  block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L4] BEFORE block  x: torch.Size([3072, 42, 768])  | frames: 12  tokens: 42  cls: 1
+[CONS][] sum_before=2.613901e+06  sum_after=2.613900e+06  diff=5.000000e-01  | x_in=(3072, 42, 768) -> x_sum=(3072, 40, 768) -> size_new=(3072, 40, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 42→40  (expected drop ≈ 2)
+[L4] AFTER  block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L5] BEFORE block  x: torch.Size([3072, 40, 768])  | frames: 12  tokens: 40  cls: 1
+[CONS][] sum_before=2.639560e+06  sum_after=2.639560e+06  diff=2.500000e-01  | x_in=(3072, 40, 768) -> x_sum=(3072, 38, 768) -> size_new=(3072, 38, 1)
+[ToMeBlock] CHECK  frames: 12→12 | cls: 1→1 | T: 40→38  (expected drop ≈ 2)
+[L5] AFTER  block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+Layer for Token Merge end
+ **************************************************
+
+Layer for Token Merge start
+ **************************************************
+[L6] BEFORE block  x: torch.Size([3072, 38, 768])  | frames: 12  tokens: 38  cls: 1
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/wlgh8749/TempMe_mine/main.py", line 532, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/wlgh8749/TempMe_mine/main.py", line 497, in main
+[rank0]:     tr_loss, global_step = train_epoch(epoch, args, model, train_dataloader,
+[rank0]:   File "/home/wlgh8749/TempMe_mine/main.py", line 292, in train_epoch
+[rank0]:     loss = model(text_ids, text_mask, video, video_mask, idx, global_step)
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1648, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1474, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/wlgh8749/TempMe_mine/tvr/models/modeling.py", line 160, in forward
+[rank0]:     video_feat = self.get_video_feat(video, video_mask)
+[rank0]:   File "/home/wlgh8749/TempMe_mine/tvr/models/modeling.py", line 274, in get_video_feat
+[rank0]:     x = res_block(x, M_frame_num=1, M_token_num=[self.tome_r])
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/wlgh8749/anaconda3/envs/teachclip/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/wlgh8749/TempMe_mine/tvr/models/module_tome_patch.py", line 258, in forward
+[rank0]:     x, self._tome_info["size"] = merge_wavg(merge_idx, x, self._tome_info["size"])
+[rank0]:   File "/home/wlgh8749/TempMe_mine/tvr/models/module_tome_merge.py", line 447, in merge_wavg
+[rank0]:     print(f"[CONS][{tag}] sum_before={s_before.item():.6e}  "
+[rank0]: KeyboardInterrupt

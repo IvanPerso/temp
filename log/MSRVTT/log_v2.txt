@@ -1,0 +1,141 @@
+[2025-09-22 08:19:03,794 tvr 110 INFO]: local_rank: 0 world_size: 1
+[2025-09-22 08:19:03,795 tvr 117 INFO]: Effective parameters:
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< anno_path: /home/wlgh8749/msrvtt_data/
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< base_encoder: ViT-B/32
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< batch_size: 256
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< batch_size_val: 256
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< clip_lr: 0.0006
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< datatype: msrvtt
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< debug_limit: 0
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< device: cuda:0
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< distributed: 0
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< do_eval: 0
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< do_train: 1
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< epochs: 1
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< frame_pos: 1
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< init_model: None
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< local_rank: 0
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< lora_dim: 8
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< max_frames: 12
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< max_words: 32
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< merge_frame_num: 2-2-3
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< merge_layer: 8-9-10
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< merge_token_proportion: 30-10
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< n_display: 50
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< output_dir: /home/wlgh8749/TempMe_mine/log/MSRVTT
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< pretrained_path: /home/wlgh8749/modules/
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< seed: 42
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< tome_propattn: True
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< tome_r: 2
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< tome_tracesource: False
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< video_framerate: 1
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< video_path: /home/wlgh8749/MSRVTT/videos/all
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< warmup_proportion: 0.1
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< weight_decay: 0.2
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< workers: 8
+[2025-09-22 08:19:03,795 tvr 119 INFO]:   <<< world_size: 1
+[2025-09-22 08:19:03,795 tvr.models.modeling 45 INFO]: v_LoRA: 8 dim
+[2025-09-22 08:19:04,097 tvr.models.modeling 79 INFO]: Position_embedding: [12, 6, 3]
+[2025-09-22 08:19:04,579 tvr.models.modeling 92 INFO]: tome: 2 r | False tracesource | True propattn
+[2025-09-22 08:19:04,580 tvr.models.modeling 94 INFO]: merge_layer: 8-9-10
+[2025-09-22 08:19:04,580 tvr.models.modeling 95 INFO]: merge_frame_num: 2-2-3
+[2025-09-22 08:19:04,580 tvr.models.modeling 96 INFO]: merge_token_proportion: 30-10
+[2025-09-22 08:19:04,580 tvr.models.modeling 97 INFO]: frame_pos: 1
+[2025-09-22 08:19:04,797 tvr 159 INFO]: ***** Running test *****
+[2025-09-22 08:19:04,797 tvr 160 INFO]:   Num examples = 1000
+[2025-09-22 08:19:04,797 tvr 161 INFO]:   Batch size = 256
+[2025-09-22 08:19:04,797 tvr 162 INFO]:   Num steps = 4
+[2025-09-22 08:19:04,797 tvr 163 INFO]: ***** Running val *****
+[2025-09-22 08:19:04,797 tvr 164 INFO]:   Num examples = 1000
+[2025-09-22 08:19:10,788 tvr 175 INFO]: ***** Running training *****
+[2025-09-22 08:19:10,789 tvr 176 INFO]:   Num examples = 180000
+[2025-09-22 08:19:10,789 tvr 177 INFO]:   Batch size = 256
+[2025-09-22 08:19:10,789 tvr 178 INFO]:   Num steps = 703
+[2025-09-22 08:19:10,790 tvr 205 INFO]: Tuned Parameters: ['clip.transformer.resblocks.0.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.0.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.1.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.1.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.10.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.10.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.11.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.11.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.2.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.2.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.3.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.3.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.4.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.4.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.5.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.5.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.6.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.6.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.7.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.7.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.8.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.8.attn.TVPt_LoRA_b', 'clip.transformer.resblocks.9.attn.TVPt_LoRA_a', 'clip.transformer.resblocks.9.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.0.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.0.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.1.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.1.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.10.TVPt_Video_Positional_embedding', 'clip.visual.transformer.resblocks.10.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.10.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.11.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.11.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.2.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.2.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.3.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.3.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.4.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.4.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.5.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.5.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.6.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.6.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.7.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.7.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.8.TVPt_Video_Positional_embedding', 'clip.visual.transformer.resblocks.8.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.8.attn.TVPt_LoRA_b', 'clip.visual.transformer.resblocks.9.TVPt_Video_Positional_embedding', 'clip.visual.transformer.resblocks.9.attn.TVPt_LoRA_a', 'clip.visual.transformer.resblocks.9.attn.TVPt_LoRA_b']
+[2025-09-22 08:21:52,248 tvr 313 INFO]: eta: 1 day, 7:28:56  epoch: 0/1  iteration: 1/703  time: 161.4474 (161.4474)  data: 158.6779 (158.6779)  loss: 3.2777 (3.2777)  lr: 0.000008571  logit_scale: 100.00max mem: 64109
+[2025-09-22 08:21:52,251 tvr 375 INFO]: [start] extract
+[2025-09-22 08:23:47,006 tvr 404 INFO]: [finish] extract
+[2025-09-22 08:23:47,006 tvr 406 INFO]: [start] calculate the similarity
+[2025-09-22 08:23:47,013 tvr 425 INFO]: [finish] calculate the similarity
+[2025-09-22 08:23:47,013 tvr 428 INFO]: [start] compute_metrics
+[2025-09-22 08:23:47,013 tvr 429 INFO]: sim matrix size: 1000, 1000
+[2025-09-22 08:23:47,033 tvr 436 INFO]: Eval base ...
+[2025-09-22 08:23:47,033 tvr 437 INFO]: Text-to-Video: R@1: 28.9 - R@5: 54.6 - R@10: 65.5 - R@50: 83.8 - Median R: 4.0 - Mean R: 38.2
+[2025-09-22 08:23:47,033 tvr 439 INFO]: Video-to-Text: R@1: 27.1 - R@5: 49.9 - R@10: 61.2 - R@50: 82.8 - Median R: 6.0 - Mean R: 40.2
+[2025-09-22 08:23:47,034 tvr 343 INFO]: The R1 is: 28.9000	| 28.9000	in base
+[2025-09-22 08:23:47,864 tvr 229 INFO]: Model saved to /home/wlgh8749/TempMe_mine/log/MSRVTT/best.pth
+[2025-09-22 08:23:47,864 tvr 348 INFO]: The best R1 is: 28.9000 at all
+[2025-09-22 08:37:01,984 tvr 313 INFO]: eta: 3:53:09  epoch: 0/1  iteration: 50/703  time: 2.3375 (21.4237)  data: 0.2291 (19.3184)  loss: 2.6022 (2.9108)  lr: 0.000428571  logit_scale: 100.00max mem: 64110
+[2025-09-22 08:52:02,163 tvr 313 INFO]: eta: 3:18:07  epoch: 0/1  iteration: 100/703  time: 2.3492 (19.7136)  data: 0.2402 (17.6156)  loss: 2.0191 (2.5192)  lr: 0.000596681  logit_scale: 100.00max mem: 64110
+[2025-09-22 09:06:09,230 tvr 313 INFO]: eta: 2:53:10  epoch: 0/1  iteration: 150/703  time: 2.3240 (18.7895)  data: 0.2135 (16.6941)  loss: 1.9919 (2.3461)  lr: 0.000576663  logit_scale: 100.00max mem: 64110
+[2025-09-22 09:06:09,233 tvr 375 INFO]: [start] extract
+[2025-09-22 09:08:06,693 tvr 404 INFO]: [finish] extract
+[2025-09-22 09:08:06,693 tvr 406 INFO]: [start] calculate the similarity
+[2025-09-22 09:08:06,700 tvr 425 INFO]: [finish] calculate the similarity
+[2025-09-22 09:08:06,701 tvr 428 INFO]: [start] compute_metrics
+[2025-09-22 09:08:06,701 tvr 429 INFO]: sim matrix size: 1000, 1000
+[2025-09-22 09:08:06,720 tvr 436 INFO]: Eval base ...
+[2025-09-22 09:08:06,720 tvr 437 INFO]: Text-to-Video: R@1: 39.4 - R@5: 66.2 - R@10: 76.9 - R@50: 92.6 - Median R: 2.0 - Mean R: 18.2
+[2025-09-22 09:08:06,720 tvr 439 INFO]: Video-to-Text: R@1: 41.4 - R@5: 68.3 - R@10: 77.2 - R@50: 93.8 - Median R: 2.0 - Mean R: 14.6
+[2025-09-22 09:08:06,721 tvr 343 INFO]: The R1 is: 39.4000	| 39.4000	in base
+[2025-09-22 09:08:07,564 tvr 229 INFO]: Model saved to /home/wlgh8749/TempMe_mine/log/MSRVTT/best.pth
+[2025-09-22 09:08:07,564 tvr 348 INFO]: The best R1 is: 39.4000 at all
+[2025-09-22 09:21:37,503 tvr 313 INFO]: eta: 2:37:02  epoch: 0/1  iteration: 200/703  time: 2.3198 (18.7335)  data: 0.2248 (16.6386)  loss: 1.8392 (2.2334)  lr: 0.000539695  logit_scale: 100.00max mem: 64110
+[2025-09-22 09:38:14,557 tvr 313 INFO]: eta: 2:23:15  epoch: 0/1  iteration: 250/703  time: 2.3186 (18.9750)  data: 0.2328 (16.8816)  loss: 1.8045 (2.1544)  lr: 0.000488043  logit_scale: 100.00max mem: 64110
+[2025-09-22 09:53:25,749 tvr 313 INFO]: eta: 2:06:36  epoch: 0/1  iteration: 300/703  time: 2.3261 (18.8498)  data: 0.2336 (16.7564)  loss: 1.8312 (2.1028)  lr: 0.000424871  logit_scale: 100.00max mem: 64110
+[2025-09-22 09:53:25,753 tvr 375 INFO]: [start] extract
+[2025-09-22 09:55:20,017 tvr 404 INFO]: [finish] extract
+[2025-09-22 09:55:20,017 tvr 406 INFO]: [start] calculate the similarity
+[2025-09-22 09:55:20,025 tvr 425 INFO]: [finish] calculate the similarity
+[2025-09-22 09:55:20,025 tvr 428 INFO]: [start] compute_metrics
+[2025-09-22 09:55:20,025 tvr 429 INFO]: sim matrix size: 1000, 1000
+[2025-09-22 09:55:20,044 tvr 436 INFO]: Eval base ...
+[2025-09-22 09:55:20,044 tvr 437 INFO]: Text-to-Video: R@1: 40.7 - R@5: 67.2 - R@10: 77.6 - R@50: 93.8 - Median R: 2.0 - Mean R: 16.9
+[2025-09-22 09:55:20,044 tvr 439 INFO]: Video-to-Text: R@1: 42.7 - R@5: 68.6 - R@10: 78.4 - R@50: 94.1 - Median R: 2.0 - Mean R: 14.3
+[2025-09-22 09:55:20,045 tvr 343 INFO]: The R1 is: 40.7000	| 40.7000	in base
+[2025-09-22 09:55:20,868 tvr 229 INFO]: Model saved to /home/wlgh8749/TempMe_mine/log/MSRVTT/best.pth
+[2025-09-22 09:55:20,868 tvr 348 INFO]: The best R1 is: 40.7000 at all
+[2025-09-22 10:07:26,999 tvr 313 INFO]: eta: 1:49:11  epoch: 0/1  iteration: 350/703  time: 2.3626 (18.5606)  data: 0.2578 (16.4665)  loss: 1.7744 (2.0607)  lr: 0.000354048  logit_scale: 100.00max mem: 64110
+[2025-09-22 10:22:59,070 tvr 313 INFO]: eta: 1:33:46  epoch: 0/1  iteration: 400/703  time: 2.3358 (18.5707)  data: 0.2497 (16.4761)  loss: 1.8040 (2.0226)  lr: 0.000279915  logit_scale: 100.00max mem: 64110
+[2025-09-22 10:38:05,871 tvr 313 INFO]: eta: 1:18:06  epoch: 0/1  iteration: 450/703  time: 2.3611 (18.5224)  data: 0.2586 (16.4285)  loss: 1.7135 (1.9902)  lr: 0.000207012  logit_scale: 100.00max mem: 64110
+[2025-09-22 10:38:05,877 tvr 375 INFO]: [start] extract
+[2025-09-22 10:40:03,927 tvr 404 INFO]: [finish] extract
+[2025-09-22 10:40:03,927 tvr 406 INFO]: [start] calculate the similarity
+[2025-09-22 10:40:03,934 tvr 425 INFO]: [finish] calculate the similarity
+[2025-09-22 10:40:03,934 tvr 428 INFO]: [start] compute_metrics
+[2025-09-22 10:40:03,934 tvr 429 INFO]: sim matrix size: 1000, 1000
+[2025-09-22 10:40:03,953 tvr 436 INFO]: Eval base ...
+[2025-09-22 10:40:03,953 tvr 437 INFO]: Text-to-Video: R@1: 41.4 - R@5: 67.6 - R@10: 78.9 - R@50: 94.3 - Median R: 2.0 - Mean R: 16.7
+[2025-09-22 10:40:03,953 tvr 439 INFO]: Video-to-Text: R@1: 42.5 - R@5: 68.8 - R@10: 79.0 - R@50: 94.7 - Median R: 2.0 - Mean R: 13.9
+[2025-09-22 10:40:03,953 tvr 343 INFO]: The R1 is: 41.4000	| 41.4000	in base
+[2025-09-22 10:40:04,784 tvr 229 INFO]: Model saved to /home/wlgh8749/TempMe_mine/log/MSRVTT/best.pth
+[2025-09-22 10:40:04,784 tvr 348 INFO]: The best R1 is: 41.4000 at all
+[2025-09-22 10:53:29,319 tvr 313 INFO]: eta: 1:02:38  epoch: 0/1  iteration: 500/703  time: 2.4020 (18.5170)  data: 0.3037 (16.4227)  loss: 1.7540 (1.9652)  lr: 0.000139805  logit_scale: 100.00max mem: 64110
+[2025-09-22 11:08:57,972 tvr 313 INFO]: eta: 0:47:13  epoch: 0/1  iteration: 550/703  time: 2.3484 (18.5221)  data: 0.2642 (16.4273)  loss: 1.7220 (1.9435)  lr: 0.000082413  logit_scale: 100.00max mem: 64110
+[2025-09-22 11:24:14,395 tvr 313 INFO]: eta: 0:31:46  epoch: 0/1  iteration: 600/703  time: 2.3636 (18.5060)  data: 0.2520 (16.4111)  loss: 1.7299 (1.9252)  lr: 0.000038351  logit_scale: 100.00max mem: 64110
+[2025-09-22 11:24:14,399 tvr 375 INFO]: [start] extract
+[2025-09-22 11:26:15,559 tvr 404 INFO]: [finish] extract
+[2025-09-22 11:26:15,560 tvr 406 INFO]: [start] calculate the similarity
+[2025-09-22 11:26:15,566 tvr 425 INFO]: [finish] calculate the similarity
+[2025-09-22 11:26:15,566 tvr 428 INFO]: [start] compute_metrics
+[2025-09-22 11:26:15,566 tvr 429 INFO]: sim matrix size: 1000, 1000
+[2025-09-22 11:26:15,586 tvr 436 INFO]: Eval base ...
+[2025-09-22 11:26:15,587 tvr 437 INFO]: Text-to-Video: R@1: 41.0 - R@5: 69.2 - R@10: 78.6 - R@50: 94.6 - Median R: 2.0 - Mean R: 16.3
+[2025-09-22 11:26:15,587 tvr 439 INFO]: Video-to-Text: R@1: 43.0 - R@5: 69.6 - R@10: 79.8 - R@50: 94.6 - Median R: 2.0 - Mean R: 13.6
+[2025-09-22 11:26:15,587 tvr 343 INFO]: The R1 is: 41.0000	| 41.4000	in base
+[2025-09-22 11:26:15,587 tvr 348 INFO]: The best R1 is: 41.4000 at all
+[2025-09-22 11:41:26,489 tvr 313 INFO]: eta: 0:16:29  epoch: 0/1  iteration: 650/703  time: 2.3197 (18.6703)  data: 0.2251 (16.5756)  loss: 1.6613 (1.9075)  lr: 0.000010319  logit_scale: 100.00max mem: 64110
+[2025-09-22 11:56:12,566 tvr 313 INFO]: eta: 0:00:55  epoch: 0/1  iteration: 700/703  time: 2.3480 (18.6025)  data: 0.2234 (16.5080)  loss: 1.6631 (1.8916)  lr: 0.000000033  logit_scale: 100.00max mem: 64110
+[2025-09-22 11:56:20,014 tvr 375 INFO]: [start] extract
+[2025-09-22 11:58:12,560 tvr 404 INFO]: [finish] extract
+[2025-09-22 11:58:12,561 tvr 406 INFO]: [start] calculate the similarity
+[2025-09-22 11:58:12,567 tvr 425 INFO]: [finish] calculate the similarity
+[2025-09-22 11:58:12,567 tvr 428 INFO]: [start] compute_metrics
+[2025-09-22 11:58:12,567 tvr 429 INFO]: sim matrix size: 1000, 1000
+[2025-09-22 11:58:12,586 tvr 436 INFO]: Eval base ...
+[2025-09-22 11:58:12,586 tvr 437 INFO]: Text-to-Video: R@1: 41.4 - R@5: 69.8 - R@10: 78.6 - R@50: 94.6 - Median R: 2.0 - Mean R: 16.3
+[2025-09-22 11:58:12,586 tvr 439 INFO]: Video-to-Text: R@1: 43.9 - R@5: 69.3 - R@10: 79.7 - R@50: 94.6 - Median R: 2.0 - Mean R: 13.5
+[2025-09-22 11:58:12,611 tvr 497 INFO]: The R1 is: 41.4000	| 41.4000	in base
+[2025-09-22 11:58:12,611 tvr 502 INFO]: The best R1 is: 41.4000 at all
+[2025-09-22 11:58:12,611 tvr 508 INFO]: ********************
+training finished with 03h 39min 01s********************

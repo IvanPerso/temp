@@ -1,0 +1,92 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "TempMe: Single GPU (direct)",
+      "type": "python",
+      "request": "launch",
+      "program": "/home/wlgh8749/TempMe_mine/main.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "env": {
+        "CUDA_VISIBLE_DEVICES": "1",
+        "DATA_PATH": "/home/wlgh8749/MSRVTT",
+        "ANNO_PATH": "/home/wlgh8749/msrvtt_data/",
+        "OUTPUT_PATH": "/home/wlgh8749/TempMe_mine/log/MSRVTT",
+        "PRETRAINED_PATH": "/home/wlgh8749/modules/"
+      },
+      "args": [
+        "--do_train", "1", "--workers", "8",
+        "--anno_path", "${env:ANNO_PATH}",
+        "--video_path", "${env:DATA_PATH}/videos/all",
+        "--datatype", "msrvtt",
+        "--output_dir", "${env:OUTPUT_PATH}",
+        "--pretrained_path", "${env:PRETRAINED_PATH}",
+        "--epochs", "5",
+        "--batch_size", "256",
+        "--batch_size_val", "256",
+        "--merge_mode", "cos_coattn"
+      ]
+    },
+    {
+      "name": "TempMe: DDP (torchrun, nproc=1)",
+      "type": "python",
+      "request": "launch",
+      "module": "torch.distributed.run",
+      "args": [
+        "--nproc_per_node=1",
+        "/home/wlgh8749/TempMe_mine/main.py",
+        "--do_train", "1", "--workers", "8",
+        "--anno_path", "${env:ANNO_PATH}",
+        "--video_path", "${env:DATA_PATH}/videos/all",
+        "--datatype", "msrvtt",
+        "--output_dir", "${env:OUTPUT_PATH}",
+        "--pretrained_path", "${env:PRETRAINED_PATH}",
+        "--epochs", "5",
+        "--batch_size", "256",
+        "--batch_size_val", "256",
+        "--merge_mode", "cos_coattn"
+      ],
+      "env": {
+        "CUDA_VISIBLE_DEVICES": "1",
+        "DATA_PATH": "/home/wlgh8749/MSRVTT",
+        "ANNO_PATH": "/home/wlgh8749/msrvtt_data/",
+        "OUTPUT_PATH": "/home/wlgh8749/TempMe_mine/log/MSRVTT",
+        "PRETRAINED_PATH": "/home/wlgh8749/modules/"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "subProcess": true
+    },
+    {
+      "name": "TempMe: DDP (torchrun, nproc=4)",
+      "type": "python",
+      "request": "launch",
+      "module": "torch.distributed.run",
+      "args": [
+        "--nproc_per_node=4",
+        "/home/wlgh8749/TempMe_mine/main.py",
+        "--do_train", "1", "--workers", "8",
+        "--anno_path", "${env:ANNO_PATH}",
+        "--video_path", "${env:DATA_PATH}/videos/all",
+        "--datatype", "msrvtt",
+        "--output_dir", "${env:OUTPUT_PATH}",
+        "--pretrained_path", "${env:PRETRAINED_PATH}",
+        "--epochs", "5",
+        "--batch_size", "256",
+        "--batch_size_val", "256",
+        "--merge_mode", "cos_coattn"
+      ],
+      "env": {
+        "CUDA_VISIBLE_DEVICES": "0,1,2,3",
+        "DATA_PATH": "/home/wlgh8749/MSRVTT",
+        "ANNO_PATH": "/home/wlgh8749/msrvtt_data/",
+        "OUTPUT_PATH": "/home/wlgh8749/TempMe_mine/log/MSRVTT",
+        "PRETRAINED_PATH": "/home/wlgh8749/modules/"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "subProcess": true
+    }
+  ]
+}

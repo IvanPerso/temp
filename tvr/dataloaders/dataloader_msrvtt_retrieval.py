@@ -59,6 +59,30 @@ class MSRVTTDataset(RetrievalDataset):
                 sentences_dict[len(sentences_dict)] = (itm['video_id'], (itm['sentence'], None, None))
                 video_dict[itm['video_id']] = join(self.video_path, "{}.mp4".format(itm['video_id']))
 
+
+        debug_limit = 0
+        if getattr(self, 'config', None) is not None:
+            # main.py의 args.debug_limit를 안전하게 읽음 (없으면 0)
+            debug_limit = int(getattr(self.config, 'debug_limit', 0) or 0)
+
+        if debug_limit > 0 and self.mode in ['all', 'text']:
+            # 앞에서 K개 쌍만 유지하고, 그 쌍에 등장하는 비디오만 남김
+            new_sentences = OrderedDict()
+            used_videos = set()
+            for i, (_, pair) in enumerate(sentences_dict.items()):
+                if i >= debug_limit:
+                    break
+                vid, cap = pair  # pair = (video_id, (caption, s, e))
+                new_sentences[len(new_sentences)] = (vid, cap)  # 인덱스 재부여(0..K-1)
+                used_videos.add(vid)
+
+            new_video_dict = OrderedDict((vid, video_dict[vid]) for vid in video_dict.keys() if vid in used_videos)
+
+            sentences_dict = new_sentences
+            video_dict = new_video_dict
+            print(f"[{subset}] DEBUG_LIMIT 적용: 쌍 {debug_limit}개로 축소 (남은 비디오 {len(video_dict)})")
+
+            
         unique_sentence = set([v[1][0] for v in sentences_dict.values()])
         print('[{}] Unique sentence is {} , all num is {}'.format(subset, len(unique_sentence), len(sentences_dict)))
 

@@ -12,6 +12,7 @@ from tqdm import tqdm
 import datetime
 from os.path import join, exists
 
+import sys
 import torch
 import torch.nn.functional as F
 from tvr.models.tokenization_clip import SimpleTokenizer as ClipTokenizer
@@ -29,11 +30,14 @@ from scipy.special import softmax
 
 allgather = AllGather.apply
 
+sys.stdout = open("debug_log.txt", "w")
+sys.stderr = sys.stdout
+
 global logger
 
 def get_args(description='Temporal Token Merging for Efficient Text-Video Retrieval'):
     parser = argparse.ArgumentParser(description=description)
-    parser.add_argument("--do_train", type=int, default=0, help="Whether to run training.")
+    parser.add_argument("--do_train", type=int, default=1, help="Whether to run training.")
     parser.add_argument("--do_eval", type=int, default=0, help="Whether to run evaluation.")
 
     parser.add_argument("--datatype", default="msrvtt", type=str, help="Point the dataset to finetune.")
@@ -61,7 +65,7 @@ def get_args(description='Temporal Token Merging for Efficient Text-Video Retrie
     parser.add_argument("--distributed", default=0, type=int, help="multi machine DDP")
 
     parser.add_argument('--n_display', type=int, default=50, help='Information display frequence')
-    parser.add_argument("--output_dir", default=None, type=str, required=True, help="The output directory where the model predictions and checkpoints will be written.")
+    parser.add_argument("--output_dir", default="/home/wlgh8749/TempMe_mine/log/MSRVTT", type=str, required=True, help="The output directory where the model predictions and checkpoints will be written.")
 
     parser.add_argument("--base_encoder", default="ViT-B/32", type=str, help="Choose a CLIP version")
 
@@ -80,7 +84,22 @@ def get_args(description='Temporal Token Merging for Efficient Text-Video Retrie
     ### R_c = 100% - 30% = 70%; R_I = 100% - 10% = 90%
     parser.add_argument('--merge_token_proportion', type=str, default='30-10')
     parser.add_argument('--frame_pos', type=int, default=1)
-    
+    parser.add_argument('--debug_limit', type=int, default=0,
+                        help='>0이면 (all/text 모드일 때) caption-영상 pair를 앞의 K개만 사용')
+    parser.add_argument('--trail_mode', type=str, default="overlay")
+    # parser.add_argument("--kf_json_train", type=str, default="/home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_train.json")
+    # parser.add_argument("--kf_json_val", type=str, default="/home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_test.json")
+    # parser.add_argument("--kf_json_test", type=str, default="/home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_test.json")
+    # parser.add_argument("--kf_json_train_test", type=str, default="/home/wlgh8749/TempMe_mine/tvr/dataloaders/kframe_json/clip_kf_train.json")
+    parser.add_argument("--merge_mode", type=str, default="wavg",
+                    choices=["wavg", "attn", "attn_softk", "cos_coattn"], help="token merge strategy")
+    parser.add_argument("--merge_tau", type=float, default=0.2,
+                        help="temperature for attention-based merging")
+    parser.add_argument("--merge_tau_mix", type=float, default=0.35,
+                    help="temperature for mixing among top-k (soft weights)")
+    parser.add_argument("--merge_k", type=int, default=5,
+                        help="top-k fanout for soft mixing")
+
     args = parser.parse_args()
 
     return args
