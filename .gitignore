@@ -181,3 +181,4 @@ log/
 *.pt
 *.ckpt
 scripts/*.txt
+log/
