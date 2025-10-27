@@ -174,3 +174,10 @@ log/
 *.pt
 *.ckpt
 
+
+# large artifacts
+log/
+*.pth
+*.pt
+*.ckpt
+scripts/*.txt
